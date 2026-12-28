@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Castuvo · Interactive studio</title>
+<link rel="stylesheet" href="studio.css?v=1"><script src="studio.js?v=1" defer></script></head>
+<body>
+<main id="desk">
+<nav id="rail" aria-label="Studio sections"><img src="assets/castuvo.png" alt="Castuvo"></nav>
+<header id="top"></header>
+<section id="work">
+<div id="pictures">
+<section id="air" class="monitor"><header><b>On Air</b><strong></strong></header><canvas width="1280" height="720" aria-label="On Air output"></canvas></section>
+<div id="right">
+<section id="next" class="monitor"><header><b>Next</b><strong></strong></header><canvas width="640" height="360" aria-label="Next picture"></canvas></section>
+<div id="controls">
+<button id="cut" title="Cut (Enter)">Cut</button><button id="black" title="Fade to black or back (B)">To black</button>
+<div class="slot"></div><div class="slot"></div><div class="slot"></div><div class="slot"></div>
+<button id="take" class="blue">Take</button>
+<input type="range" id="bar" min="0" max="1000" value="0" aria-label="Transition by hand"></div>
+</div></div>
+<header id="shelf"><strong>Sources</strong><span id="count"></span><div id="filters"></div>
+<input id="search" type="search" placeholder="Find a source" aria-label="Find a source"><button id="add" class="blue">＋ Add source</button></header>
+<div id="cards"></div>
+</section>
+<section id="dock"><header id="tabs"></header><div id="side"></div></section>
+<footer><span id="status" role="status">Studio demo</span><span id="clock"></span><button id="reset">Reset demo</button></footer>
+</main>
+<dialog id="panel"><header><strong id="heading"></strong><button id="dismiss" aria-label="Close panel">×</button></header><div id="body"></div></dialog>
+</body></html>
