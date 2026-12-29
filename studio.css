@@ -32,7 +32,7 @@ header,footer,.row,#filters,.group{display:flex;align-items:center;gap:7px}
 .monitor{border:2px solid var(--air);border-radius:9px;overflow:hidden;background:var(--panel);align-self:start;min-width:0}
 #next{border:1px solid var(--next)}
 .monitor header{height:32px;gap:2px}
-.monitor b{display:grid;align-items:center;background:var(--air);padding:0 22px 0 10px;height:100%;clip-path:polygon(0 0,100% 0,82% 100%,0 100%);font:700 14px 'Arial Narrow','Segoe UI',sans-serif}
+.monitor b{color:white;display:grid;align-items:center;background:var(--air);padding:0 22px 0 10px;height:100%;clip-path:polygon(0 0,100% 0,82% 100%,0 100%);font:700 14px 'Arial Narrow','Segoe UI',sans-serif}
 #next b{background:var(--next);color:var(--ink)}
 .monitor strong,.name,.track span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .monitor button{font-size:12px;height:28px}
@@ -58,7 +58,7 @@ input[type=range]::-moz-range-thumb{width:9px;height:17px;border:0;border-radius
 .card .thumb{width:100%;height:auto;position:relative;padding:0;border-radius:0}
 .badges{position:absolute;left:5px;top:5px;display:flex;gap:4px}
 .badges b{padding:3px 6px;border-radius:5px;font-size:11px}
-.badges .on{background:var(--air)}.badges .queued{background:var(--next);color:var(--ink)}
+.badges .on{background:var(--air);color:white}.badges .queued{background:var(--next);color:var(--ink)}
 .name{border-left:5px solid;margin:6px 7px;padding-left:6px;font-size:12px;font-weight:600;cursor:grab}
 .card .row{padding:0 5px;margin:3px 0;gap:3px}
 .card .row button{padding:0 4px;height:24px;flex:1;font-size:12px}

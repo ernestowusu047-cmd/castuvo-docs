@@ -258,7 +258,7 @@ function dock(k){desk.classList.remove('closed');tab=k;side();if(document.body.c
 function search(){
  const term=$('#search').value.trim().toLowerCase();
  for(const s of sources)s.card.hidden=!!s.hidden||(filter>=0&&s.color!==filter)||!s.name.toLowerCase().includes(term);
- all('#filters button').forEach((b,i)=>b.classList.toggle('active',filter===i));
+ all('#filters button').forEach((b,i)=>{b.classList.toggle('active',filter===i);b.setAttribute('aria-pressed',filter===i)});
  $('#count').textContent=sources.length
 }
 $('#search').oninput=search;
