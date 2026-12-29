@@ -486,7 +486,7 @@ function outputs(){
  panel('Outputs');btn(body,'Displays',mirror);btn(body,'Separate files',separate);
  btn(body,recording?'Stop recording':'Record',()=>{closePanel();record()});
  btn(body,live?'End rehearsal':'Go Live · rehearsal',()=>{closePanel();rehearse()});
- const link=el('a',body,'','Streaming and NDI setup ↗');link.href='/integrations.html';link.target='_top'
+ const link=el('a',body,'','Streaming setup ↗');link.href='/integrations.html';link.target='_top'
 }
 function togglePause(){
  paused=!paused;
